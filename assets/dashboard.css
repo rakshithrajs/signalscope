@@ -1,0 +1,176 @@
+:root {
+    --page-bg: #0d1016;
+    --page-bg-soft: #171b23;
+    --surface: #171a20;
+    --surface-alt: #1f2430;
+    --surface-alt-2: #252b38;
+    --border: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.14);
+    --text: #f3f4f6;
+    --muted: #98a2b3;
+    --accent: #e60023;
+    --accent-soft: #ffccd5;
+    --teal: #2dd4bf;
+    --shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+html,
+body {
+    min-height: 100%;
+    background:
+        radial-gradient(circle at top left, rgba(230, 0, 35, 0.18), transparent 28%),
+        radial-gradient(circle at top right, rgba(45, 212, 191, 0.12), transparent 24%),
+        linear-gradient(180deg, var(--page-bg) 0%, var(--page-bg-soft) 44%, #10141b 100%);
+    color: var(--text);
+    font-family: Avenir Next, Segoe UI, sans-serif;
+}
+
+body,
+#react-entry-point,
+#_dash-app-content {
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+.js-plotly-plot .plotly .gtitle {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.dashboard-shell {
+    color: var(--text);
+}
+
+.dashboard-shell .card,
+.dashboard-shell .card-body,
+.dashboard-shell .form-control,
+.dashboard-shell .table {
+    color: inherit;
+}
+
+.dashboard-shell a {
+    color: var(--accent-soft);
+}
+
+.dashboard-shell .js-plotly-plot .plotly .modebar {
+    background: rgba(23, 26, 32, 0.75) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 999px !important;
+}
+
+.dashboard-shell .js-plotly-plot .plotly .modebar-btn svg {
+    fill: var(--text) !important;
+}
+
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner table {
+    border-collapse: separate !important;
+    border-spacing: 0;
+}
+
+.dashboard-dropdown .Select-control,
+.dashboard-dropdown .Select-menu-outer,
+.dashboard-dropdown .Select-menu,
+.dashboard-dropdown .Select-placeholder,
+.dashboard-dropdown .Select-value-label,
+.dashboard-dropdown .Select-value,
+.dashboard-dropdown .Select input,
+.dashboard-dropdown .Select div,
+.dashboard-dropdown .VirtualizedSelectOption {
+    background: var(--surface-alt) !important;
+    color: var(--text) !important;
+    border-color: var(--border) !important;
+}
+
+.dashboard-dropdown .Select-control {
+    border-radius: 16px !important;
+    min-height: 50px !important;
+    box-shadow: none !important;
+    background-image: none !important;
+}
+
+.dashboard-dropdown .Select-control:hover,
+.dashboard-dropdown.is-focused .Select-control,
+.dashboard-dropdown .is-focused:not(.is-open) > .Select-control,
+.dashboard-dropdown .Select.is-focused > .Select-control {
+    border-color: var(--border-strong) !important;
+    box-shadow: 0 0 0 1px rgba(230, 0, 35, 0.25) !important;
+}
+
+.dashboard-dropdown .Select-placeholder {
+    color: var(--muted) !important;
+}
+
+.dashboard-dropdown .Select-arrow-zone,
+.dashboard-dropdown .Select-clear-zone,
+.dashboard-dropdown .Select-arrow {
+    color: var(--muted) !important;
+}
+
+.dashboard-dropdown .Select--multi .Select-value {
+    background: rgba(230, 0, 35, 0.16) !important;
+    border: 1px solid rgba(230, 0, 35, 0.3) !important;
+    border-radius: 999px !important;
+    color: var(--accent-soft) !important;
+}
+
+.dashboard-dropdown .VirtualizedSelectFocusedOption,
+.dashboard-dropdown .VirtualizedSelectSelectedOption {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: var(--text) !important;
+}
+
+.dashboard-dropdown .Select-menu-outer {
+    margin-top: 0.35rem;
+    border-radius: 16px !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: var(--shadow) !important;
+}
+
+.dashboard-shell .dash-table-container .dash-spreadsheet-menu {
+    color: var(--muted);
+}
+
+.dashboard-shell .dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th,
+.dashboard-shell .dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td {
+    border-color: var(--border) !important;
+}
+
+.dashboard-shell .dash-table-container input,
+.dashboard-shell .dash-table-container textarea,
+.dashboard-shell .dash-filter input,
+.dashboard-shell .dash-filter textarea {
+    background: var(--surface-alt) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+}
+
+.dashboard-shell .dash-table-container input::placeholder,
+.dashboard-shell .dash-table-container textarea::placeholder {
+    color: var(--muted) !important;
+}
+
+.dashboard-shell .dash-table-container input:focus,
+.dashboard-shell .dash-table-container textarea:focus {
+    border-color: var(--border-strong) !important;
+    box-shadow: 0 0 0 1px rgba(45, 212, 191, 0.22) !important;
+    outline: none !important;
+}
+
+.dashboard-shell .dash-cell.focused,
+.dashboard-shell .dash-cell.cell--selected,
+.dashboard-shell .dash-header.focused,
+.dashboard-shell .dash-header.cell--selected {
+    background: rgba(255, 255, 255, 0.06) !important;
+    border-color: var(--border-strong) !important;
+}
+
+.dashboard-shell .dash-table-tooltip {
+    background: var(--surface-alt-2) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+}
+
+.dash-table-container .dash-spreadsheet-menu {
+    color: var(--muted);
+}
