@@ -88,10 +88,13 @@ uv run python main.py --live --lookback-days 90 --reset-db --dashboard
 ```
 
 ## Screenshots
-
-- Dashboard overview placeholder
-- Trending topic panel placeholder
-- Topic frequency and sentiment charts placeholder
+ 
+ ![Dashboard screenshot placeholder](pics/dashboard_screenshot.png)
+ Dashboard overview
+![Trending topic panel placeholder](pics/trending_topics.png)
+ Trending topics panel
+![Topic frequency and sentiment charts placeholder](pics/topic_frequency_setiment.png)
+ Topic frequency and sentiment charts
 
 ## Future Improvements
 
